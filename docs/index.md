@@ -29,7 +29,7 @@ I enjoy playing electronic games, especially First-Person Shooter (FPS) games an
 
 I have a keen interest in electronic music.
 
-I am also a fan of [SCP Foundation](https://scp-wiki-cn.wikidot.com/).
+I am also fans of [SCP Foundation](https://scp-wiki-cn.wikidot.com/).
 
 ## Contact
 
